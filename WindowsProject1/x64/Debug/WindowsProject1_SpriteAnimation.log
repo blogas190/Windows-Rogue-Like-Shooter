@@ -1,0 +1,10 @@
+﻿  KMatrix2.cpp
+  KMatrix3.cpp
+  KTileManager.cpp
+C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\KTileManager.cpp(72,1): error C2471: cannot update program database 'C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\x64\Debug\vc143.idb'
+  KVector2.cpp
+C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\KVector2.cpp(1,1): error C1033: cannot open program database 'C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\x64\Debug\vc143.pdb'
+  WindowsProject1.cpp
+C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\WindowsProject1.cpp(1,1): error C1033: cannot open program database 'C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\x64\Debug\vc143.pdb'
+  Generating Code...
+C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\KMatrix3.cpp(1,1): error C1033: cannot open program database 'C:\Users\bloga\OneDrive\Desktop\Possible portfolio projects\3D programming midterm\WindowsProject16-SpriteAnimation\WindowsProject1\x64\Debug\vc143.pdb'
